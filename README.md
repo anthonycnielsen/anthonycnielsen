@@ -6,6 +6,6 @@ I design the system and engineer AI coding agents to write the code, then test i
 
 - 🔧 **See how it's built:** [fieldflow-showcase](https://github.com/anthonycnielsen/fieldflow-showcase), with architecture, engineering decisions, real incidents and code excerpts (the product repo is private)
 - 🎓 Quantitative Finance + Computer Science @ Stevens Institute of Technology, graduating Dec 2027
-- 📍 Hoboken, NJ
+- 📍 Hoboken, NJ · [LinkedIn](https://www.linkedin.com/in/anthonycnielsen)
 
 **Stack:** React · Node.js · PostgreSQL (Supabase, row-level security) · Stripe Connect · Twilio · Netlify · Claude API
